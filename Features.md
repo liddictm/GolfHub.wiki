@@ -6,9 +6,9 @@ Each user has groups that they are apart of, we will let them have as many group
 ### Uses:
 Groups are the core of managing users by other users. Groups allow you to create Events (Golf outings) for said group and help manage events for that group. When you view the group, you see many different stats for each member of that group.
 
-**model info:** name: groups; location: Users.models.user_data
+**model info:** `name: groups`; `location: Users.models.user_data`
  
 ## Tournaments 
-**model class info:** <name: tours>; <location: MainWebsite.models>
+**model class info:** `name: tours`; `location: MainWebsite.models`
 
 **Golf Courses**
