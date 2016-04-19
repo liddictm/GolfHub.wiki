@@ -9,6 +9,6 @@ Groups are the core of managing users by other users. Groups allow you to create
 **model info:** name: groups; location: Users.models.user_data
  
 ## Tournaments 
-**model info:** name: tours; location: MainWebsite.models
+**model class info:** <name: tours>; <location: MainWebsite.models>
 
 **Golf Courses**
